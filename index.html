@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>7lm Store</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Tahoma,sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      overflow:hidden;
+      color:white;
+      background:url("data:image/jpeg;base64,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") no-repeat center center/cover;
+      position:relative;
+    }
+
+    body::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.55);
+      backdrop-filter:blur(3px);
+    }
+
+    .box{
+      position:relative;
+      z-index:2;
+      background:rgba(255,255,255,0.08);
+      padding:40px;
+      border-radius:25px;
+      border:1px solid rgba(255,255,255,0.2);
+      backdrop-filter:blur(10px);
+      width:90%;
+      max-width:700px;
+      box-shadow:0 0 30px rgba(0,0,0,0.5);
+    }
+
+    h1{
+      font-size:45px;
+      margin-bottom:20px;
+    }
+
+    p{
+      font-size:24px;
+      margin-bottom:25px;
+      color:#ddd;
+    }
+
+    a{
+      display:inline-block;
+      padding:15px 35px;
+      border-radius:15px;
+      text-decoration:none;
+      color:white;
+      background:#5865F2;
+      font-size:22px;
+      transition:0.3s;
+    }
+
+    a:hover{
+      transform:scale(1.05);
+      background:#4752c4;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h1>حياك الله</h1>
+
+    <p>
+      الدس الخاص لمتجر 7lm
+      <br><br>
+      بالاختصار الشديد متجر فايف ام
+    </p>
+
+    <a href="https://discord.gg/Tru4VdGw5W" target="_blank">
+      دخول الدسكورد
+    </a>
+  </div>
+
+</body>
+</html>
